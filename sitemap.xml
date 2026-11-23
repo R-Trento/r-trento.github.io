@@ -1,99 +1,99 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://rtug.unitn.it/meetings/25.2-meeting.html</loc>
-    <lastmod>2026-11-16T02:54:50.446Z</lastmod>
+    <loc>https://rtug.unitn.it/bibliography.html</loc>
+    <lastmod>2026-11-23T03:51:45.408Z</lastmod>
   </url>
   <url>
     <loc>https://rtug.unitn.it/meetings/25.1-meeting.html</loc>
-    <lastmod>2026-11-16T02:54:50.446Z</lastmod>
+    <lastmod>2026-11-23T03:51:45.514Z</lastmod>
   </url>
   <url>
-    <loc>https://rtug.unitn.it/members.html</loc>
-    <lastmod>2026-11-16T02:54:50.466Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rtug.unitn.it/slides.html</loc>
-    <lastmod>2026-11-16T02:54:50.514Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rtug.unitn.it/slides/dickson-25.1.html</loc>
-    <lastmod>2026-11-16T02:54:50.581Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rtug.unitn.it/slides/rtug-25.1.html</loc>
-    <lastmod>2026-11-16T02:54:50.585Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rtug.unitn.it/slides/micciolo-espa-25.1.html</loc>
-    <lastmod>2026-11-16T02:54:50.585Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rtug.unitn.it/posts/007-r-consortium/index.html</loc>
-    <lastmod>2026-11-16T02:54:50.486Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rtug.unitn.it/posts/002-logo/index.html</loc>
-    <lastmod>2026-11-16T02:54:50.476Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rtug.unitn.it/posts/011-mdbplyr/mdbplyr.html</loc>
-    <lastmod>2026-11-16T02:54:50.512Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rtug.unitn.it/posts/008-tukey-vs-student/tukey-vs-student.html</loc>
-    <lastmod>2026-11-16T02:54:50.496Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rtug.unitn.it/contact.html</loc>
-    <lastmod>2026-11-16T02:54:50.343Z</lastmod>
+    <loc>https://rtug.unitn.it/meetings/25.2-meeting.html</loc>
+    <lastmod>2026-11-23T03:51:45.514Z</lastmod>
   </url>
   <url>
     <loc>https://rtug.unitn.it/posts.html</loc>
-    <lastmod>2026-11-16T02:54:50.466Z</lastmod>
+    <lastmod>2026-11-23T03:51:45.537Z</lastmod>
   </url>
   <url>
-    <loc>https://rtug.unitn.it/posts/004-adas.utils/index.html</loc>
-    <lastmod>2026-11-16T02:54:50.481Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rtug.unitn.it/posts/003-logscale/index.html</loc>
-    <lastmod>2026-11-16T02:54:50.476Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rtug.unitn.it/posts/005-domain/index.html</loc>
-    <lastmod>2026-11-16T02:54:50.485Z</lastmod>
-  </url>
-  <url>
-    <loc>https://rtug.unitn.it/posts/001-opening/001-opening.html</loc>
-    <lastmod>2026-11-16T02:54:50.471Z</lastmod>
+    <loc>https://rtug.unitn.it/posts/002-logo/index.html</loc>
+    <lastmod>2026-11-23T03:51:45.548Z</lastmod>
   </url>
   <url>
     <loc>https://rtug.unitn.it/posts/006-tukey/index.html</loc>
-    <lastmod>2026-11-16T02:54:50.486Z</lastmod>
+    <lastmod>2026-11-23T03:51:45.559Z</lastmod>
   </url>
   <url>
-    <loc>https://rtug.unitn.it/bibliography.html</loc>
-    <lastmod>2026-11-16T02:54:50.343Z</lastmod>
+    <loc>https://rtug.unitn.it/posts/001-opening/001-opening.html</loc>
+    <lastmod>2026-11-23T03:51:45.542Z</lastmod>
   </url>
   <url>
-    <loc>https://rtug.unitn.it/slides/ciani-25.1.html</loc>
-    <lastmod>2026-11-16T02:54:50.575Z</lastmod>
+    <loc>https://rtug.unitn.it/posts/003-logscale/index.html</loc>
+    <lastmod>2026-11-23T03:51:45.548Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rtug.unitn.it/posts/008-tukey-vs-student/tukey-vs-student.html</loc>
+    <lastmod>2026-11-23T03:51:45.569Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rtug.unitn.it/posts/007-r-consortium/index.html</loc>
+    <lastmod>2026-11-23T03:51:45.559Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rtug.unitn.it/contact.html</loc>
+    <lastmod>2026-11-23T03:51:45.408Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rtug.unitn.it/members.html</loc>
+    <lastmod>2026-11-23T03:51:45.537Z</lastmod>
   </url>
   <url>
     <loc>https://rtug.unitn.it/slides/bosetti-25.1/index.html</loc>
-    <lastmod>2026-11-16T02:54:50.514Z</lastmod>
+    <lastmod>2026-11-23T03:51:45.588Z</lastmod>
   </url>
   <url>
-    <loc>https://rtug.unitn.it/meetings.html</loc>
-    <lastmod>2026-11-16T02:54:50.444Z</lastmod>
+    <loc>https://rtug.unitn.it/slides/micciolo-espa-25.1.html</loc>
+    <lastmod>2026-11-23T03:51:45.661Z</lastmod>
   </url>
   <url>
-    <loc>https://rtug.unitn.it/index.html</loc>
-    <lastmod>2026-11-16T02:54:50.444Z</lastmod>
+    <loc>https://rtug.unitn.it/slides/ciani-25.1.html</loc>
+    <lastmod>2026-11-23T03:51:45.651Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rtug.unitn.it/slides/rtug-25.1.html</loc>
+    <lastmod>2026-11-23T03:51:45.661Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rtug.unitn.it/slides/dickson-25.1.html</loc>
+    <lastmod>2026-11-23T03:51:45.656Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rtug.unitn.it/slides.html</loc>
+    <lastmod>2026-11-23T03:51:45.588Z</lastmod>
   </url>
   <url>
     <loc>https://rtug.unitn.it/about.html</loc>
-    <lastmod>2026-11-16T02:54:50.343Z</lastmod>
+    <lastmod>2026-11-23T03:51:45.408Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rtug.unitn.it/posts/004-adas.utils/index.html</loc>
+    <lastmod>2026-11-23T03:51:45.553Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rtug.unitn.it/posts/005-domain/index.html</loc>
+    <lastmod>2026-11-23T03:51:45.558Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rtug.unitn.it/posts/011-mdbplyr/mdbplyr.html</loc>
+    <lastmod>2026-11-23T03:51:45.586Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rtug.unitn.it/meetings.html</loc>
+    <lastmod>2026-11-23T03:51:45.513Z</lastmod>
+  </url>
+  <url>
+    <loc>https://rtug.unitn.it/index.html</loc>
+    <lastmod>2026-11-23T03:51:45.513Z</lastmod>
   </url>
 </urlset>
